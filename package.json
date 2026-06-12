@@ -1,0 +1,10 @@
+{
+  "name": "com.av.unity-toolkit",
+  "version": "1.0.0",
+  "displayName": "Ascend Visual Toolkit",
+  "description": "A collection of helpful utilities for Unity development, including glTFast to URP material converters.",
+  "unity": "2021.3",
+  "author": {
+    "name": "Ascend Visual"
+  }
+}
